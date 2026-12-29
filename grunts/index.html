@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ascendancy Path Blockers</title>
+<style>
+:root { --bg: #f6f4ee; --fg: #1d1d1b; --muted: #6b6a64; --card: #fffdf7; --line: #e2ddd0; --gold: #b8892c; --johto: #b4532a; --sinnoh: #3a6ea5; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #17171a; --fg: #ecebe6; --muted: #a3a29c; --card: #222226; --line: #36363c; --gold: #d9ad55; --johto: #e08a5f; --sinnoh: #7fa9d8; } }
+:root[data-theme="dark"] { --bg: #17171a; --fg: #ecebe6; --muted: #a3a29c; --card: #222226; --line: #36363c; --gold: #d9ad55; --johto: #e08a5f; --sinnoh: #7fa9d8; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.5 system-ui, sans-serif; }
+main { max-width: 1100px; margin: 0 auto; padding: 24px 16px 48px; }
+h1 { font-size: 24px; margin: 0 0 4px; } .muted { color: var(--muted); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 520px), 1fr)); gap: 16px; margin-top: 20px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+.card header { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.card h2 { font-size: 17px; margin: 0; }
+.region { font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 99px; border: 1px solid currentColor; }
+.r-johto { color: var(--johto); } .r-sinnoh { color: var(--sinnoh); }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: 2px 12px; margin: 8px 0; } dt { color: var(--muted); } dd { margin: 0; }
+.pics { display: flex; flex-wrap: wrap; gap: 10px; } figure { margin: 0; }
+img { max-width: 100%; height: auto; image-rendering: pixelated; border-radius: 4px; border: 1px solid var(--line); }
+figcaption { font-size: 12px; color: var(--muted); }
+</style></head><body><main>
+<h1>The Ascendancy's path blockers</h1>
+<p class="muted">12 grunts in 6 places, where a Cut tree or Rock Smash rock held a real path in Johto or
+Sinnoh (a survey of every map: paths only, not item pockets), and on Sinnoh's two bike routes. Each steps aside when the
+old obstacle would have opened. Talked to, they mutter; a few let slip something about the Sinjoh Ruins. Their sprites
+are Team Galactic's grunts for now.</p>
+<div class="grid"><article class="card"><header><h2>Ravaged Path</h2><span class="region r-sinnoh">Sinnoh</span></header>
+<p>The way through from Route 204&#x27;s south half to its north half and Floaroma Town (Rock Smash).</p>
+<dl><dt>Grunts</dt><dd>3 at (21, 42), (21, 43), (21, 44), facing west</dd>
+<dt>Steps aside</dt><dd>the Coal Badge (Roark), where Platinum allowed Rock Smash</dd></dl>
+<div class="pics"><figure><img src="shots/Ravaged_Path_before.png" alt="Ravaged Path, before" width="256" height="192"><figcaption>Before: in the way</figcaption></figure><figure><img src="shots/Ravaged_Path_after.png" alt="Ravaged Path, after" width="256" height="192"><figcaption>After: stepped aside</figcaption></figure></div></article><article class="card"><header><h2>Ilex Forest</h2><span class="region r-johto">Johto</span></header>
+<p>The only way through Ilex Forest to Route 34 and Goldenrod City: the Cut tree beside the charcoal maker&#x27;s shrine path.</p>
+<dl><dt>Grunts</dt><dd>1 at (16, 62), facing south</dd>
+<dt>Steps aside</dt><dd>HM01 (Cut) received in Ilex Forest, after the Hive Badge</dd></dl>
+<div class="pics"><figure><img src="shots/Ilex_Forest_before.png" alt="Ilex Forest, before" width="256" height="192"><figcaption>Before: in the way</figcaption></figure><figure><img src="shots/Ilex_Forest_after.png" alt="Ilex Forest, after" width="256" height="192"><figcaption>After: stepped aside</figcaption></figure></div></article><article class="card"><header><h2>Route 30</h2><span class="region r-johto">Johto</span></header>
+<p>Route 30&#x27;s west side, with two trainers (Mikey and Don).</p>
+<dl><dt>Grunts</dt><dd>1 at (559, 295), facing east</dd>
+<dt>Steps aside</dt><dd>HM01 (Cut) received in Ilex Forest, after the Hive Badge</dd></dl>
+<div class="pics"><figure><img src="shots/Route_30_before.png" alt="Route 30, before" width="256" height="192"><figcaption>Before: in the way</figcaption></figure><figure><img src="shots/Route_30_after.png" alt="Route 30, after" width="256" height="192"><figcaption>After: stepped aside</figcaption></figure></div></article><article class="card"><header><h2>Eterna Forest, outside</h2><span class="region r-sinnoh">Sinnoh</span></header>
+<p>The strip outside Eterna Forest from Floaroma&#x27;s side to Eterna City, which skips the Valley Windworks and Eterna Forest.</p>
+<dl><dt>Grunts</dt><dd>2 at (216, 566), (216, 567), facing west</dd>
+<dt>Steps aside</dt><dd>the Forest Badge (Gardenia), where Platinum allowed Cut</dd></dl>
+<div class="pics"><figure><img src="shots/Eterna_Forests_outside_strip_before.png" alt="Eterna Forest, outside, before" width="256" height="192"><figcaption>Before: in the way</figcaption></figure><figure><img src="shots/Eterna_Forests_outside_strip_after.png" alt="Eterna Forest, outside, after" width="256" height="192"><figcaption>After: stepped aside</figcaption></figure></div></article><article class="card"><header><h2>Route 206</h2><span class="region r-sinnoh">Sinnoh</span></header>
+<p>The walking strip beside the Cycling Road, from Route 207 and Oreburgh City to Route 206&#x27;s north, Wayward Cave and Eterna City.</p>
+<dl><dt>Grunts</dt><dd>2 at (310, 690), (311, 690), facing south</dd>
+<dt>Steps aside</dt><dd>the Forest Badge (Gardenia), where Platinum allowed Cut</dd></dl>
+<div class="pics"><figure><img src="shots/Route_206_before.png" alt="Route 206, before" width="256" height="192"><figcaption>Before: in the way</figcaption></figure><figure><img src="shots/Route_206_after.png" alt="Route 206, after" width="256" height="192"><figcaption>After: stepped aside</figcaption></figure></div></article><article class="card"><header><h2>Route 206, the Cycling Road&#x27;s south gate</h2><span class="region r-sinnoh">Sinnoh</span></header>
+<p>The Cycling Road from its south end: with Johto&#x27;s Bicycle it would reach Eterna City before the Windworks.</p>
+<dl><dt>Grunts</dt><dd>3 at (6, 3), (7, 3), (8, 3), facing south</dd>
+<dt>Steps aside</dt><dd>the Forest Badge (Gardenia), where Platinum allowed Cut</dd></dl>
+<div class="pics"><figure><img src="shots/The_Cycling_Roads_gate_before.png" alt="Route 206, the Cycling Road&#x27;s south gate, before" width="256" height="192"><figcaption>Before: in the way</figcaption></figure><figure><img src="shots/The_Cycling_Roads_gate_after.png" alt="Route 206, the Cycling Road&#x27;s south gate, after" width="256" height="192"><figcaption>After: stepped aside</figcaption></figure></div></article></div>
+</main></body></html>
